@@ -8,7 +8,7 @@ This research project investigates the relationship between social media behavio
 ## 📁 App Code
 You can access the Flutter app code for this project here:
 
-👉 [Google Drive — App Source Code](https://drive.google.com/drive/folders/1B6gE1NkYHo0CbxVCnpfXptx-ovyK9rwu?usp=sharing) :contentReference[oaicite:0]{index=0}
+👉 [Google Drive — App Source Code](https://drive.google.com/drive/folders/1B6gE1NkYHo0CbxVCnpfXptx-ovyK9rwu?usp=sharing)
 
 ---
 
